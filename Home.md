@@ -10,6 +10,8 @@ The current version adds nine types of multiblock pressure plates called Floor M
 
 **Metal:** Metal floor mats are a bit different.  Instead of using the vanilla mechanic of weighted pressure plates, metal floor mats are triggered only by players.  _Finally, the convenience of a pressure plate outside your doors that won't let mobs inside!_
 
+***
+
 ## Special features:
 
 ### Gold floor mats:
@@ -18,7 +20,9 @@ Gold floor mats are only triggered by players who placed the floor mat.  The flo
 ### External power:
 Floor mats pulse when a block they are on is powered by an external source.  While this makes them a cheap way of sending redstone signals long distances, it was a feature designed with trap doors in mind.  While simply walking on a floor mat is a fine way to open a row of trap doors covering a set of stairs descending into your _questionably lit_ basement or mine entrance, this feature allows a well placed button to trigger a floor mat above you, opening that row of trap doors.... _or lava dispensers, I won't judge._
 
+***
+
 ## Features by Version:
 
-**v1.0**: Introduced the nine types of floor mats and the special features of *Gold floor mats* and *External power*.  
+**v1.0**: Introduced the nine types of floor mats and the special features of *[Gold floor mats](https://github.com/D0CTOR-ZED/FloorMats/wiki#gold-floor-mats)* and *[External power](https://github.com/D0CTOR-ZED/FloorMats/wiki#external-power)*.  
 **v?.?**: [Click here for potential future content](https://github.com/D0CTOR-ZED/FloorMats/wiki/Future-Content)
