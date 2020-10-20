@@ -20,4 +20,5 @@ Floor mats pulse when a block they are on is powered by an external source.  Whi
 
 ## Features by Version:
 
-**v1.0**: Introduced the nine types of floor mats and the special features of *Gold floor mats* and *External power*.
+**v1.0**: Introduced the nine types of floor mats and the special features of *Gold floor mats* and *External power*.  
+**v?.?**: [Click here for potential future content](https://github.com/D0CTOR-ZED/FloorMats/wiki/Future-Content)
