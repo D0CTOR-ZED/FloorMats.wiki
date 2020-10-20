@@ -1,0 +1,20 @@
+## Welcome to the FloorMats wiki!
+
+_Thank you for taking an interest in my first Minecraft mod._
+
+The current version adds 9 types of multiblock pressure plates called Floor Mats in three categories:
+
+**Wooden:** Wooden floor mats are activated just like wooden pressure plates.  Basically, any player, mob or dropped item can trigger a wooden floor mat.
+
+**Stone:** Stone floor mats are similar, but are not triggered by items.
+
+**Metal:** Metal floor mats are a bit different.  Instead of using the vanilla mechanic of weighted pressure plates, metal floor mats are triggered only by players.  Finally, the convenience of a pressure plate outside your doors that won't let mobs inside!
+
+## Additional features:
+
+### Gold floor mats:
+They are only triggered by players who placed the floor mat.  The floor mat keeps track of any player who placed any of its blocks, even if those blocks are removed later.  This means that a small floor mat can be linked to a large group.
+
+### External power:
+Floor mats pulse when a block they are on is powered by an external source.  While this makes them a cheap way of sending redstone signals long distances, it was a feature designed with trap doors in mind.  While simply walking on a floor mat is a fine way to open a row of trap doors covering a set of stairs descending into your _questionably lit_ basement or mine entrance, this feature allows a well placed button to trigger a floor mat above you, opening that row of trap doors.... or lava dispensers, I won't judge.
+
