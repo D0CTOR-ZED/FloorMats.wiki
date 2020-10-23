@@ -30,7 +30,6 @@ If permitted by the server config (defaults to true), you can link multiple floo
 
 ## Features by Version:
 
-**v1.0**: Introduced the nine types of floor mats and the special features of *[Gold floor mats](https://github.com/D0CTOR-ZED/FloorMats/wiki#gold-floor-mats)* and *[External power](https://github.com/D0CTOR-ZED/FloorMats/wiki#external-power)*.
-**v1.1**: Added a server config file and introduced the special feature of *[Connection control](https://github.com/D0CTOR-ZED/FloorMats/wiki#connection-control)* and *[Remote connections](https://github.com/D0CTOR-ZED/FloorMats/wiki#remote-connections)*.
-
+**v1.0**: Introduced the nine types of floor mats and the special features of *[Gold floor mats](https://github.com/D0CTOR-ZED/FloorMats/wiki#gold-floor-mats)* and *[External power](https://github.com/D0CTOR-ZED/FloorMats/wiki#external-power)*.    
+**v1.1**: Added a server config file and introduced the special feature of *[Connection control](https://github.com/D0CTOR-ZED/FloorMats/wiki#connection-control)* and *[Remote connections](https://github.com/D0CTOR-ZED/FloorMats/wiki#remote-connections)*.    
 **v?.?**: [Click here for potential future content](https://github.com/D0CTOR-ZED/FloorMats/wiki/Future-Content)
