@@ -24,7 +24,7 @@ Floor mats pulse when a block they are on is powered by an external source.  Whi
 Break and re-establish connections between individual floor mat blocks by right-clicking adjacent floor mat blocks with any of the tools allowed by the server config file.  Floor mats can be separated while remaining touching if all connections are broken.  __This can also be used for aesthetics by making interesting patterns in a larger floor mat._  The default settings include the common tools found in most tech mods, wrench, hammer, etc.
 
 ### Remote linking: v1.1
-If permitted by the server config (defaults to true), you can link multiple floor mats within the same dimension by right-clicking floor mats with an ender pearl.  The first click will 'mark' that floor mat.  The second click will consume an ender pearl and link the two floor mats.  To remove a link from a linked floor mat, simply right-click a floor mat twice.  It is was linked with more than one other floor mat, the remaining floor mats will still be linked to each other.  If a linked floor mat is divided into multiple floor mats, each resulting floor mat will be part of the link.
+If permitted by the server config (defaults to true), you can link multiple floor mats within the same dimension by right-clicking floor mats with an ender pearl.  The first click will _mark_ that floor mat.  The second click will consume an ender pearl and link the two floor mats.  To remove a link from a linked floor mat, simply right-click a floor mat twice.  It is was linked with more than one other floor mat, the remaining floor mats will still be linked to each other.  If a linked floor mat is divided into multiple floor mats, each resulting floor mat will be part of the link.
 
 ***
 
