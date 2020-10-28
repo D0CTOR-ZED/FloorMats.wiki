@@ -1,6 +1,7 @@
 ## Welcome to the FloorMats wiki!
 
-_Thank you for taking an interest in my first Minecraft mod._
+_Thank you for taking an interest in my first Minecraft mod._    
+https://www.curseforge.com/minecraft/mc-mods/floor-mats
 
 The current version adds nine types of multiblock pressure plates called Floor Mats in three categories:
 
