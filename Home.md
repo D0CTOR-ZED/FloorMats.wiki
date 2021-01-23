@@ -11,6 +11,8 @@ The current version adds nine types of multiblock pressure plates called Floor M
 
 **Metal:** Metal floor mats are a bit different.  Instead of using the vanilla mechanic of weighted pressure plates, metal floor mats are triggered only by players.  _Finally, the convenience of a pressure plate outside your doors that won't let mobs inside!_
 
+**Gilded Wood:** Gilded wood floor mats have the appearance of, well...., gilded wood, but with the function of the gold floor mats.
+
 ***
 
 ## Special features:
@@ -27,10 +29,14 @@ Break and re-establish connections between individual floor mat blocks by right-
 ### Remote linking: v1.1
 Link multiple floor mats, within the same dimension, by right-clicking floor mats with an ender pearl (or any item with a `floormats:linkers` tag).  The first click will _mark_ that floor mat.  The second click will link the two floor mats.  To remove a link from a linked floor mat, simply right-click a floor mat twice.  If it was linked with more than one other floor mat, the remaining floor mats will still be linked to each other.  If a linked floor mat is divided into multiple floor mats, each resulting floor mat will be part of the link.  `/floormats:tools` will show a list of items that can be used.  Items that stack will be consumed when links are made.  Non-stacking items with durability will lose durability.
 
+### Gilded wood floor mats: v1.2
+Gilded wood floor mats have the appearance of gilded wood and the activation of gold floor mats.
+
 ***
 
 ## Features by Version:
 
 **v1.0**: Introduced the nine types of floor mats and the special features of *[Gold floor mats](https://github.com/D0CTOR-ZED/FloorMats/wiki#gold-floor-mats)* and *[External power](https://github.com/D0CTOR-ZED/FloorMats/wiki#external-power)*.    
 **v1.1**: Added the special feature of *[Connection control](https://github.com/D0CTOR-ZED/FloorMats/wiki#connection-control)* and *[Remote connections](https://github.com/D0CTOR-ZED/FloorMats/wiki#remote-connections)*.  Two tags are added to configure those features.    
+**v1.2**: Added gilded wood floor mats.    
 **v?.?**: [Click here for potential future content](https://github.com/D0CTOR-ZED/FloorMats/wiki/Future-Content)
