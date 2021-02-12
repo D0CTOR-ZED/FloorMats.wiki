@@ -31,18 +31,18 @@ Break and re-establish connections between individual floor mat blocks by right-
 ### Remote linking: v1.1
 Link multiple floor mats, within the same dimension, by right-clicking floor mats with an ender pearl (or any item with a `floormats:linkers` tag).  The first click will _mark_ that floor mat.  The second click will link the two floor mats.  To remove a link from a linked floor mat, simply right-click a floor mat twice.  If it was linked with more than one other floor mat, the remaining floor mats will still be linked to each other.  If a linked floor mat is divided into multiple floor mats, each resulting floor mat will be part of the link.  `/floormats:tools` will show a list of items that can be used.  Items that stack will be consumed when links are made.  Non-stacking items with durability will lose durability.
 
-### Gilded wood floor mats: v1.2
+### Gilded wood: v1.2
 Gilded wood floor mats have the appearance of gilded wood and the activation of gold floor mats.
 
-### Treated wood floor mats: v1.3
+### Treated wood: v1.3
 Treated wood floor mats are crafted using creosote and either 8 wooden or 8 gilded Wood floor mats.  Version 1.15 requires a bucket of creosote for the center.  In version 1.16, you should be able to use just about any fluid container (including a bucket), as long as it contains a bucket or more of creosote.
 
 ***
 
 ## Features by Version:
 
-**v1.0**: Introduced the nine types of floor mats and the special features of *[Gold floor mats](https://github.com/D0CTOR-ZED/FloorMats/wiki#gold-floor-mats)* and *[External power](https://github.com/D0CTOR-ZED/FloorMats/wiki#external-power)*.    
-**v1.1**: Added the special feature of *[Connection control](https://github.com/D0CTOR-ZED/FloorMats/wiki#connection-control)* and *[Remote connections](https://github.com/D0CTOR-ZED/FloorMats/wiki#remote-connections)*.  Two tags are added to configure those features.    
-**v1.2**: Added gilded wood floor mats.    
-**v1.3**: Added treated wood floor mats, when used with Immersive Engineering.    
+**v1.0**: Introduced the nine types of floor mats and the special features of *[Gold floor mats](https://github.com/D0CTOR-ZED/FloorMats/wiki#gold-floor-mats-v10)* and *[External power](https://github.com/D0CTOR-ZED/FloorMats/wiki#external-power-v10)*.    
+**v1.1**: Added the special feature of *[Connection control](https://github.com/D0CTOR-ZED/FloorMats/wiki#connection-control-v11)* and *[Remote connections](https://github.com/D0CTOR-ZED/FloorMats/wiki#remote-connections-v11)*.  Two tags are added to configure those features.    
+**v1.2**: Added *[Gilded wood](https://github.com/D0CTOR-ZED/FloorMats/wiki#gilded-wood-floor-mats-v12)* floor mats.    
+**v1.3**: Added *[Treated wood](https://github.com/D0CTOR-ZED/FloorMats/wiki/Home/_edit#treated-wood-v13)* floor mats, when used with Immersive Engineering.    
 **v?.?**: [Click here for potential future content](https://github.com/D0CTOR-ZED/FloorMats/wiki/Future-Content)
