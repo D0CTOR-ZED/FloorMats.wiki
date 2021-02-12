@@ -35,7 +35,7 @@ Link multiple floor mats, within the same dimension, by right-clicking floor mat
 Gilded wood floor mats have the appearance of gilded wood and the activation of gold floor mats.
 
 ### Treated wood: v1.3
-Treated wood floor mats are crafted using creosote and either 8 wooden or 8 gilded Wood floor mats.  Version 1.15 requires a bucket of creosote for the center.  In version 1.16, you should be able to use just about any fluid container (including a bucket), as long as it contains a bucket or more of creosote.
+Treated wood floor mats require Immersive Engineering to be present.  They are crafted using a bucket of creosote.  Version 1.15 requires an actual bucket of creosote.  In version 1.16, you should be able to use just about any fluid container (including a bucket), as long as it contains a bucket or more of creosote.  Both versions use a tag called `forge:creosote`.  In 1.15, it is an item tag.  This tag can be modified to change what is considered a valid center item for the recipe.  In 1.16, it is a fluid tag.  The fluid tag could be altered to change what is considered a valid fluid for the crafting.
 
 ***
 
