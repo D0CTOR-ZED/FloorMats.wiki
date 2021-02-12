@@ -42,7 +42,7 @@ Treated wood floor mats are crafted using creosote and either 8 wooden or 8 gild
 ## Features by Version:
 
 **v1.0**: Introduced the nine types of floor mats and the special features of *[Gold floor mats](https://github.com/D0CTOR-ZED/FloorMats/wiki#gold-floor-mats-v10)* and *[External power](https://github.com/D0CTOR-ZED/FloorMats/wiki#external-power-v10)*.    
-**v1.1**: Added the special feature of *[Connection control](https://github.com/D0CTOR-ZED/FloorMats/wiki#connection-control-v11)* and *[Remote connections](https://github.com/D0CTOR-ZED/FloorMats/wiki#remote-connections-v11)*.  Two tags are added to configure those features.    
+**v1.1**: Added the special feature of *[Connection control](https://github.com/D0CTOR-ZED/FloorMats/wiki#connection-control-v11)* and *[Remote linking](https://github.com/D0CTOR-ZED/FloorMats/wiki#remote-linking-v11)*.  Two tags are added to configure those features.    
 **v1.2**: Added *[Gilded wood](https://github.com/D0CTOR-ZED/FloorMats/wiki#gilded-wood-floor-mats-v12)* floor mats.    
-**v1.3**: Added *[Treated wood](https://github.com/D0CTOR-ZED/FloorMats/wiki/Home/_edit#treated-wood-v13)* floor mats, when used with Immersive Engineering.    
+**v1.3**: Added *[Treated wood](https://github.com/D0CTOR-ZED/FloorMats/wiki#treated-wood-floor-mats-v13)* floor mats, when used with Immersive Engineering.    
 **v?.?**: [Click here for potential future content](https://github.com/D0CTOR-ZED/FloorMats/wiki/Future-Content)
