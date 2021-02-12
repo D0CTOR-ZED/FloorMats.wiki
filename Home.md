@@ -3,7 +3,7 @@
 _Thank you for taking an interest in my first Minecraft mod._    
 https://www.curseforge.com/minecraft/mc-mods/floor-mats
 
-The current version adds nine types of multiblock pressure plates called Floor Mats in three categories:
+There are now at least fifteen types of multiblock pressure plates called Floor Mats in five categories:
 
 **Wooden:** Wooden floor mats are activated just like wooden pressure plates.  Basically, any player, mob or dropped item can trigger a wooden floor mat.
 
@@ -12,6 +12,8 @@ The current version adds nine types of multiblock pressure plates called Floor M
 **Metal:** Metal floor mats are a bit different.  Instead of using the vanilla mechanic of weighted pressure plates, metal floor mats are triggered only by players.  _Finally, the convenience of a pressure plate outside your doors that won't let mobs inside!_
 
 **Gilded Wood:** Gilded wood floor mats have the appearance of, well...., gilded wood, but with the function of the gold floor mats.
+
+**Treated Wood:** Treated wood floor mats are added when Immersive Engineering is present.  They come in both treated wood and gilded treated wood (oh, the fancy!) varieties.
 
 ***
 
@@ -32,6 +34,9 @@ Link multiple floor mats, within the same dimension, by right-clicking floor mat
 ### Gilded wood floor mats: v1.2
 Gilded wood floor mats have the appearance of gilded wood and the activation of gold floor mats.
 
+### Treated wood floor mats: v1.3
+Treated wood floor mats are crafted using creosote and either 8 wooden or 8 gilded Wood floor mats.  Version 1.15 requires a bucket of creosote for the center.  In version 1.16, you should be able to use just about any fluid container (including a bucket), as long as it contains a bucket or more of creosote.
+
 ***
 
 ## Features by Version:
@@ -39,4 +44,5 @@ Gilded wood floor mats have the appearance of gilded wood and the activation of 
 **v1.0**: Introduced the nine types of floor mats and the special features of *[Gold floor mats](https://github.com/D0CTOR-ZED/FloorMats/wiki#gold-floor-mats)* and *[External power](https://github.com/D0CTOR-ZED/FloorMats/wiki#external-power)*.    
 **v1.1**: Added the special feature of *[Connection control](https://github.com/D0CTOR-ZED/FloorMats/wiki#connection-control)* and *[Remote connections](https://github.com/D0CTOR-ZED/FloorMats/wiki#remote-connections)*.  Two tags are added to configure those features.    
 **v1.2**: Added gilded wood floor mats.    
+**v1.3**: Added treated wood floor mats, when used with Immersive Engineering.    
 **v?.?**: [Click here for potential future content](https://github.com/D0CTOR-ZED/FloorMats/wiki/Future-Content)
