@@ -1,0 +1,3 @@
+## Connected Blocks
+
+These blocks are decorative blocks with the style of floor mats.  While they don't act like pressure plates, they do have the connected textures and those connections can be changed using a *[connector](https://github.com/D0CTOR-ZED/FloorMats/wiki/Floor-Mats#connection-control)*.  As full blocks, they have connected textures on all six sides, so they can be used as walls and ceilings too.  Unlike floor mats, which can only connect a side if there is a compatible floor mat adjacent, connected blocks can have their connection changed regardless of their neighbor to allow for more aesthetic choices.
