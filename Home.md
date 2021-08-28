@@ -23,7 +23,7 @@ There are now at least fifteen types of multiblock pressure plates called Floor 
 
 ### Materials
 
-#### Gold/gilded:
+#### Gold / gilded:
 Gold/gilded floor mats are only triggered by players who placed the floor mat.  The floor mat keeps track of any player who placed any of its blocks, even if those blocks are removed later.  This means that a small floor mat can be linked to a large group.
 
 #### Treated wood:
@@ -43,23 +43,26 @@ Break and re-establish connections between individual floor mat blocks by right-
 #### Remote linking:
 Link multiple floor mats, within the same dimension, by right-clicking floor mats with an ender pearl (or any item with a `floormats:linkers` tag).  The first click will _mark_ that floor mat.  The second click will link the two floor mats.  To remove a link from a linked floor mat, simply right-click a floor mat twice.  If it was linked with more than one other floor mat, the remaining floor mats will still be linked to each other.  If a linked floor mat is divided into multiple floor mats, each resulting floor mat will be part of the link.  `/floormats:tools` will show a list of items that can be used.  Items that stack will be consumed when links are made.  Non-stacking items with durability will lose durability.
 
-#### Opening player access:
-You can clear the player listing of gold/gilded floor mats so they are activated by any player.  If the floor mat is expanded (by adding more floor mats), the placing players will get added to the player listing so re-opening would have to be done if desired.  To open the listing, use a connector while holding an iron block (or any item with a `floormats:opener` tag).
+#### Modifiers:
+Modifiers are applied to floor mats already placed in the world by right-clicking the floor mat with a connector (stick, etc.) while holding a select item in your off-hand.
 
-#### Inverting player access:
-You can invert how the player listing of gold/gilded floor mats work so they are activated by any player _not_ on the list of players that placed them floor mat.  To invert the listing, use a connector while holding a redstone torch (or any item with a `floormats:inverters` tag).
+##### Opening player access:
+You can clear the player listing of gold/gilded floor mats so they are activated by any player.  If the floor mat is expanded (by adding more floor mats), the placing players will get added to the player listing so re-opening would have to be done if desired.  To open the listing, use a connector while holding an iron block (or any item with a `floormats:opener` tag) in your other hand.
 
-#### Muffling:
-You can silence floor mats work so they operate silently.  To muffle the floor mat, use a connector while holding a wool block (or any item with a `floormats:mufflers` tag).  This is a toggle, so you can un-muffle floor mats the same way.
+##### Inverting player access:
+You can invert how the player listing of gold/gilded floor mats work so they are activated by any player _not_ on the list of players that placed them floor mat.  To invert the listing, use a connector while holding a redstone torch (or any item with a `floormats:inverters` tag) in your other hand.  Inverting the floor mat a second time will restore it to un-inverted control.
+
+##### Muffling:
+You can silence floor mats work so they operate silently.  To muffle the floor mat, use a connector while holding a wool block (or any item with a `floormats:mufflers` tag) in your other hand.  This is a toggle, so you can un-muffle floor mats the same way.
 
 ***
 
 ## Features by Version:
 
-**v1.0**: Introduced the nine types of floor mats and the special features of *[Gold floor mats](https://github.com/D0CTOR-ZED/FloorMats/wiki#gold-floor-mats-v10)* and *[External power](https://github.com/D0CTOR-ZED/FloorMats/wiki#external-power-v10)*.    
-**v1.1**: Added the special feature of *[Connection control](https://github.com/D0CTOR-ZED/FloorMats/wiki#connection-control-v11)* and *[Remote linking](https://github.com/D0CTOR-ZED/FloorMats/wiki#remote-linking-v11)*.  Two tags are added to configure those features.    
-**v1.2**: Added *[Gilded wood](https://github.com/D0CTOR-ZED/FloorMats/wiki#gilded-wood-v12)* floor mats.    
-**v1.3**: Added *[Treated wood](https://github.com/D0CTOR-ZED/FloorMats/wiki#treated-wood-v13)* floor mats, when used with Immersive Engineering.    
-**v1.4**: Added *[Connected Blocks](https://github.com/D0CTOR-ZED/FloorMats/wiki#connected-blocks-v14)*.    
-**v1.5**: Added *[Camouflage](https://github.com/D0CTOR-ZED/FloorMats/wiki#camouflage-v15)* floor mats and the ability to apply *[Modifiers](https://github.com/D0CTOR-ZED/FloorMats/wiki#modifiers-v15)* such as opening player access, inverting player access and muffling.    
+**v1.0**: Introduced the nine types of floor mats and the special features of *[Gold floor mats](https://github.com/D0CTOR-ZED/FloorMats/wiki#gold--gilded)* and *[External power](https://github.com/D0CTOR-ZED/FloorMats/wiki#external-power)*.    
+**v1.1**: Added the special feature of *[Connection control](https://github.com/D0CTOR-ZED/FloorMats/wiki#connection-control)* and *[Remote linking](https://github.com/D0CTOR-ZED/FloorMats/wiki#remote-linking)*.  Two tags are added to configure those features.    
+**v1.2**: Added *[Gilded wood](https://github.com/D0CTOR-ZED/FloorMats/wiki#gold--gilded)* floor mats.    
+**v1.3**: Added *[Treated wood](https://github.com/D0CTOR-ZED/FloorMats/wiki#treated-wood)* floor mats, when used with Immersive Engineering.    
+**v1.4**: Added *[Connected Blocks](https://github.com/D0CTOR-ZED/FloorMats/wiki#connected-blocks)*.    
+**v1.5**: Added *[Camouflage](https://github.com/D0CTOR-ZED/FloorMats/wiki#camouflage)* floor mats and the ability to apply *[Modifiers](https://github.com/D0CTOR-ZED/FloorMats/wiki#modifiers)*, specifically opening player access, inverting player access and muffling.    
 **v?.?**: [Click here for potential future content](https://github.com/D0CTOR-ZED/FloorMats/wiki/Future-Content)
