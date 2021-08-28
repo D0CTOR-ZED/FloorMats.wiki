@@ -63,6 +63,6 @@ You can silence floor mats work so they operate silently.  To muffle the floor m
 **v1.1**: Added the special feature of *[Connection control](https://github.com/D0CTOR-ZED/FloorMats/wiki#connection-control)* and *[Remote linking](https://github.com/D0CTOR-ZED/FloorMats/wiki#remote-linking)*.  Two tags are added to configure those features.    
 **v1.2**: Added *[Gilded wood](https://github.com/D0CTOR-ZED/FloorMats/wiki#gold--gilded)* floor mats.    
 **v1.3**: Added *[Treated wood](https://github.com/D0CTOR-ZED/FloorMats/wiki#treated-wood)* floor mats, when used with Immersive Engineering.    
-**v1.4**: Added *[Connected Blocks](https://github.com/D0CTOR-ZED/FloorMats/wiki#connected-blocks)*.    
+**v1.4**: Added *[Connected Blocks](https://github.com/D0CTOR-ZED/FloorMats/wiki/Connected-Blocks)*.    
 **v1.5**: Added *[Camouflage](https://github.com/D0CTOR-ZED/FloorMats/wiki#camouflage)* floor mats and the ability to apply *[Modifiers](https://github.com/D0CTOR-ZED/FloorMats/wiki#modifiers)*, specifically opening player access, inverting player access and muffling.    
 **v?.?**: [Click here for potential future content](https://github.com/D0CTOR-ZED/FloorMats/wiki/Future-Content)
